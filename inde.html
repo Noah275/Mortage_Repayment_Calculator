@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mortgage-Repayment-Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <div class="calculatorBox">
+            <div class="calculatorWrapper">
+
+
+                <form>
+                <div class="calculatorContent">
+
+                    <div class="calculatorWord">
+                        <h1>mortage calculator</h1>
+                        <p>clear all</p>
+                    </div>
+
+                    <div class="amountBox">
+                        <h5>mortage amount</h5>
+
+                        <div class="amount__Box">
+                            <div class="amount__BoxContent">
+                                <p>£</p>
+                            </div>
+                              
+                            <div class="amount__BoxNum">
+                                <input type="text" placeholder="300" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mortgageWrapper">
+                        <div class="mortgage__TermWord">
+                            <h5>mortgage term</h5>
+                            <div class="mortgage__TermBox">
+                                <input type="text" placeholder="25" required>
+                                <div class="mortgage__TermYear">
+                                    <p>years</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="mortgage__RateWord">
+                            <h5>interest rate</h5>
+                            <div class="mortgage__RateBox">
+                                <input type="text" placeholder="5.25" required>
+                                <div class="mortgage__Rate">
+                                    <p>%</p>
+                                </div>
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="mortgageType">
+                        <h5>mortgage type</h5>
+
+                        <div class="mortgageRepay">
+                             <input type="radio" name="selecion" />
+                            <label>repayment</label>
+                        </div>
+
+                        <div class="mortgageInterest">
+                             <input type="radio" name="selecion" />
+                            <label>interest only</label>
+                        </div>
+
+
+                    </div>
+
+                    <button type="submit"><img src="images/icon-calculator.svg" alt="calculator">calculate repayment</button>
+
+                </div>
+            </form>
+
+
+            <div class="resultBox">
+                <div class="resultImage">
+                    <img src="images/illustration-empty.svg" alt="logo">
+                </div>
+
+                <div class="result__Word">
+                    <h1>Results shown here</h1>
+                    <p>Complete the form and click "calculate repayments" to see what your monthly repayments would be.</p>
+                </div>
+            </div>
+
+
+            </div>
+
+
+
+
+
+        </div>
+    </main>
+</body>
+</html>
